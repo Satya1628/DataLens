@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="DataLens turns datasets into clear answers, visualizations and insights.">
+  <title>DataLens — See what your data is telling you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav shell" aria-label="Main navigation">
+    <a class="brand" href="#" aria-label="DataLens home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>DataLens</span>
+    </a>
+    <div class="nav-links">
+      <a href="#product">Product</a><a href="#workflow">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <button class="text-btn" data-scroll="#product">Sign in</button>
+      <button class="dark-cta" data-scroll="#product">Get started <span>↗</span></button>
+    </div>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </nav>
+  <div class="mobile-nav shell" aria-hidden="true">
+    <a href="#product">Product</a><a href="#workflow">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a>
+    <button class="lime-cta" data-scroll="#product">Get started →</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="grid-bg"></div><div class="orb orb-a"></div><div class="orb orb-b"></div>
+  <div class="hero-copy shell reveal">
+    <div class="pill"><span class="pulse"></span> AI-powered data analysis</div>
+    <h1>See what your <em>data</em> is telling you.</h1>
+    <p>Upload a dataset, ask questions in plain English, and turn complex numbers into clear answers and visualizations.</p>
+    <div class="hero-actions">
+      <button class="lime-cta" data-scroll="#product">Start exploring <span>→</span></button>
+      <button class="ghost-cta" id="demoOpen"><span class="play">▶</span> See it in action</button>
+    </div>
+    <small class="hero-note">No SQL. No dashboard busywork. Just ask.</small>
+  </div>
+
+  <div class="product-frame shell reveal" id="product">
+    <div class="browser-bar">
+      <div class="traffic"><i></i><i></i><i></i></div>
+      <div class="browser-title"><b>D</b> DataLens workspace</div>
+      <div class="live"><span></span> Live demo</div>
+    </div>
+    <div class="app">
+      <aside class="side">
+        <div class="side-brand"><span class="brand-mark small"><i></i><i></i><i></i></span> DataLens</div>
+        <button class="side-link active">◈ <span>Overview</span></button>
+        <button class="side-link">⌁ <span>Data</span></button>
+        <button class="side-link">▦ <span>Visuals</span></button>
+        <button class="side-link">✦ <span>Insights</span></button>
+        <div class="side-rule"></div><label>WORKSPACE</label>
+        <div class="dataset"><b>CSV</b><span><strong>sales_2026.csv</strong><small>18,420 rows</small></span></div>
+      </aside>
+      <section class="workspace">
+        <div class="workspace-head">
+          <div><small>SALES ANALYTICS</small><h2 id="chartTitle">Revenue overview</h2></div>
+          <button class="export">Export ↓</button>
+        </div>
+        <div class="metrics">
+          <article><small>Total revenue</small><strong id="metricRevenue">$284,920</strong><span>↑ 18.4%</span></article>
+          <article><small>Orders</small><strong>8,642</strong><span>↑ 12.8%</span></article>
+          <article><small>Avg. order</small><strong>$32.96</strong><span>↑ 4.7%</span></article>
+        </div>
+        <article class="chart-card">
+          <div class="chart-head"><div><small>Revenue</small><strong id="chartValue">$284,920</strong></div><div class="tabs"><button class="tab active">6M</button><button class="tab">1Y</button></div></div>
+          <div class="chart-wrap">
+            <div class="lines"><i></i><i></i><i></i><i></i></div>
+            <svg viewBox="0 0 800 240" preserveAspectRatio="none" aria-label="Revenue trend chart" role="img">
+              <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-opacity=".22"/><stop offset="1" stop-opacity="0"/></linearGradient></defs>
+              <path class="area" d="M0 205 C70 180 95 195 145 165 C190 138 215 157 260 130 C305 105 335 118 380 125 C425 132 450 90 500 105 C550 120 575 80 620 70 C670 58 710 72 750 42 C770 28 790 35 800 20 L800 240 L0 240Z"/>
+              <path class="line" d="M0 205 C70 180 95 195 145 165 C190 138 215 157 260 130 C305 105 335 118 380 125 C425 132 450 90 500 105 C550 120 575 80 620 70 C670 58 710 72 750 42 C770 28 790 35 800 20"/>
+              <circle cx="800" cy="20" r="5"/>
+            </svg>
+            <div class="axis"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+          </div>
+        </article>
+        <article class="insight">
+          <div class="spark">✦</div><div><div class="insight-title">DataLens insight <b>AI</b></div>
+          <p id="insightText">Revenue increased primarily because of stronger Enterprise sales in Q2. The Enterprise segment contributed <strong>31%</strong> of total growth.</p></div>
+        </article>
+        <div class="query">
+          <span>✦</span><input id="query" placeholder="Ask anything about your data..." aria-label="Ask about your data"><button id="ask">→</button>
+        </div>
+        <div class="suggestions">
+          <button data-q="Which category grew fastest?">Which category grew fastest?</button>
+          <button data-q="Show revenue by region">Revenue by region</button>
+          <button data-q="What drove growth?">What drove growth?</button>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="statement section-pad reveal">
+  <div class="shell narrow">
+    <small class="eyebrow">FROM DATA TO CLARITY</small>
+    <h2>Stop staring at spreadsheets.<br><span>Start understanding them.</span></h2>
+    <p>DataLens handles the repetitive analysis so you can spend your time deciding what the numbers mean.</p>
+  </div>
+</section>
+
+<section class="workflow section-pad" id="workflow">
+  <div class="shell">
+    <div class="section-head reveal"><small class="eyebrow">HOW IT WORKS</small><h2>Analysis without <span>the busywork.</span></h2><p>From raw data to useful insight in three simple steps.</p></div>
+    <div class="steps">
+      <article class="step reveal"><small>01</small><div class="step-rule"></div><div class="step-icon">↑</div><h3>Bring your data</h3><p>Drop in a CSV, spreadsheet, or dataset and DataLens gets to work.</p><div class="mini upload"><b>↑</b><span><strong>Drop your file here</strong><small>CSV · XLSX · JSON</small></span></div></article>
+      <article class="step reveal"><small>02</small><div class="step-rule"></div><div class="step-icon">✦</div><h3>Ask naturally</h3><p>Forget formulas and queries. Ask your question like you would ask a colleague.</p><div class="mini"><span class="question">“Which region grew fastest?”</span><span class="answer">↳ West region · +24.8%</span></div></article>
+      <article class="step reveal"><small>03</small><div class="step-rule"></div><div class="step-icon">◇</div><h3>Understand</h3><p>Get visualizations, explanations, and insights you can actually act on.</p><div class="mini result-bars"><i></i><i></i><i></i><i></i><strong>Growth identified</strong></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="features">
+  <div class="shell">
+    <div class="section-head center reveal"><small class="eyebrow">BUILT FOR THE WAY YOU THINK</small><h2>Powerful analysis.<br><span>Without the complexity.</span></h2></div>
+    <div class="feature-grid">
+      <article class="feature large reveal"><div><span class="feature-icon">✦</span><h3>Ask your data</h3><p>Turn questions into analysis using natural language. No SQL required.</p></div><div class="chat-art"><div>Show me the fastest growing products</div><div>✦ Electronics grew <b>24.8%</b></div></div></article>
+      <article class="feature reveal"><span class="feature-icon">◫</span><h3>Beautiful visuals</h3><p>Turn numbers into charts that make patterns obvious.</p><div class="bars-art"><i></i><i></i><i></i><i></i><i></i></div></article>
+      <article class="feature reveal"><span class="feature-icon">◈</span><h3>Find the signal</h3><p>Surface trends and anomalies hiding inside your data.</p><div class="signal-art"><i></i><i></i><i></i><i class="hot"></i><i></i><i></i><i></i></div></article>
+      <article class="feature large dark reveal"><span class="feature-icon">↗</span><h3>From insight to action</h3><p>Export your analysis and share findings with your team.</p><div class="report-art"><b>Q2 Revenue report</b><i></i><i></i><i></i><i></i></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="demo-section section-pad">
+  <div class="shell demo-grid">
+    <div class="demo-copy reveal"><small class="eyebrow">TRY THE IDEA</small><h2>Ask a question.<br><span>See what happens.</span></h2><p>Choose a question and watch the product respond.</p></div>
+    <div class="demo-ui reveal">
+      <div class="demo-top"><b>D</b><span>DataLens demo</span><em>● Interactive</em></div>
+      <div class="demo-main">
+        <div class="demo-prompt">✦ <span id="demoQuestion">Which region generated the most revenue?</span></div>
+        <strong id="demoValue">$92.4K</strong><small id="demoLabel">West region revenue</small><em id="demoChange">↑ 24.8% vs previous period</em>
+        <div class="demo-bars"><div><i style="height:52%"></i><small>North</small></div><div><i style="height:68%"></i><small>South</small></div><div><i class="hot" style="height:94%"></i><small>West</small></div><div><i style="height:61%"></i><small>East</small></div></div>
+      </div>
+      <div class="demo-choices"><button class="chosen" data-type="region">Most revenue by region</button><button data-type="product">Fastest growing product</button><button data-type="trend">What changed?</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta section-pad reveal">
+  <div class="orb orb-c"></div><div class="shell narrow"><small class="eyebrow">YOUR DATA IS WAITING</small><h2>Make your data<br><em>make sense.</em></h2><p>Stop searching through spreadsheets for answers. Start asking better questions.</p><button class="lime-cta" data-scroll="#product">Start exploring <span>→</span></button></div>
+</section>
+
+<section class="faq section-pad" id="faq">
+  <div class="shell narrow"><div class="section-head center reveal"><small class="eyebrow">QUESTIONS</small><h2>A few things <span>you might wonder.</span></h2></div>
+    <div class="faq-list">
+      <details class="reveal"><summary>What kind of data can I analyze?<b>+</b></summary><p>DataLens is designed around structured datasets such as CSV, spreadsheet, and JSON files. This homepage uses sample data for its interactive demo.</p></details>
+      <details class="reveal"><summary>Do I need to know SQL?<b>+</b></summary><p>No. The product concept is built around asking questions in natural language rather than writing database queries.</p></details>
+      <details class="reveal"><summary>Can DataLens create charts?<b>+</b></summary><p>Yes. The product concept turns questions into visualizations such as trends, comparisons, and distributions.</p></details>
+      <details class="reveal"><summary>Is the dashboard on this page real?<b>+</b></summary><p>This homepage contains an interactive product demonstration using sample data to communicate the intended product experience.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="shell footer-main"><div><a class="brand" href="#"><span class="brand-mark"><i></i><i></i><i></i></span> DataLens</a><p>See what your data is telling you.</p></div><div class="footer-cols"><div><b>Product</b><a href="#product">Overview</a><a href="#features">Features</a><a href="#workflow">How it works</a></div><div><b>Company</b><a href="#">About</a><a href="#">Contact</a><a href="#">Careers</a></div><div><b>Legal</b><a href="#">Privacy</a><a href="#">Terms</a></div></div></div>
+  <div class="shell footer-bottom"><span>© 2026 DataLens</span><span>Frontend challenge demo · Sample data</span></div>
+</footer>
+
+<div class="modal" id="modal" aria-hidden="true"><div class="backdrop"></div><div class="modal-card"><button id="modalClose" class="close">×</button><div class="modal-play">▶</div><h3>DataLens in action</h3><p>Ask a question, explore the answer, and let the data guide the next question.</p><div class="modal-example"><small>Example query</small><strong>“What drove revenue growth?”</strong><div class="scan"></div><span>✦ Enterprise sales contributed the largest share of growth this quarter.</span></div></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
